@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+    <title>Restaurante Gourmet</title>
+
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+
+<body>
+
+
+<h1>Restaurante Gourmet</h1>
+
+<h2>Lista de cocineros</h2>
+
+
+
+{% for cocinero in cocineros %}
+
+<div class="tarjeta">
+
+
+    <h3>{{ cocinero.nombre }}</h3>
+
+
+    <p>
+        Especialidad:
+        {{ cocinero.especialidad }}
+    </p>
+
+
+    <p>
+        Experiencia:
+        {{ cocinero.experiencia }} años
+    </p>
+
+
+</div>
+
+
+{% endfor %}
+
+
+
+<a href="/nuevo">
+Añadir nuevo cocinero
+</a>
+
+
+</body>
+
+
+</html>

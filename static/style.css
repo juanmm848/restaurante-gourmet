@@ -1,0 +1,38 @@
+body {
+
+    font-family: Arial;
+    margin: 40px;
+    text-align: center;
+
+}
+
+
+.tarjeta {
+
+    border: 1px solid black;
+    border-radius: 10px;
+
+    width: 300px;
+
+    margin: 20px auto;
+    padding: 15px;
+
+}
+
+
+input {
+
+    display: block;
+
+    margin: 10px auto;
+
+    padding: 8px;
+
+}
+
+
+button {
+
+    padding: 10px;
+
+}

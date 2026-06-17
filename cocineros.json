@@ -1,0 +1,27 @@
+[
+    {
+        "nombre": "Andoni Ramirez",
+        "especialidad": "Cocina Japonesa",
+        "experiencia": 7
+    },
+    {
+        "nombre": "Mikel Villa",
+        "especialidad": "Repostería",
+        "experiencia": 11
+    },
+    {
+        "nombre": "Hugo Rayo",
+        "especialidad": "Cocina Italiana",
+        "experiencia": 22
+    },
+    {
+        "nombre": "Xabier Iglesias",
+        "especialidad": "Cocina Vasca",
+        "experiencia": 5
+    },
+    {
+        "nombre": "Juan",
+        "especialidad": "pasta",
+        "experiencia": 3
+    }
+]
